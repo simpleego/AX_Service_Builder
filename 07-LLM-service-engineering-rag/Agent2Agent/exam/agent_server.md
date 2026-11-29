@@ -1,3 +1,9 @@
+
+# A2A 서버와 클라이언트 간 요청 처리 아키텍쳐
+
+<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/33063eb3-fa02-4d14-8c67-ca511f9bd986" />
+
+
 ```python
 import uvicorn
 from a2a.server.apps import A2AStarletteApplication
