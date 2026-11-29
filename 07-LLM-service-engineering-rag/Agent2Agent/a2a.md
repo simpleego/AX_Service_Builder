@@ -65,3 +65,8 @@
   }
 }
 ```
+
+# Part, Message, Artifact의 관계
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/8c12abd1-2d9b-46c0-9cb5-e98a8b06d96a" />
+
