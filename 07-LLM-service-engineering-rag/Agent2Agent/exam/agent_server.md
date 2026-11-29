@@ -1,9 +1,7 @@
 
 # A2A 서버와 클라이언트 간 요청 처리 아키텍쳐
 
-<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/33063eb3-fa02-4d14-8c67-ca511f9bd986" />
-
-<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/63aac0ab-ddee-4643-b606-c4cda36c5a27" />
+<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/c12a8f57-931a-4fcd-9ea4-aa72910a3ab0" />
 
 
 
