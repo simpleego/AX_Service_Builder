@@ -52,6 +52,3 @@ if __name__ == '__main__':
         host='0.0.0.0',
         port=9999
     )
-```[cite: 3, 4, 5, 6, 7]
-
-*(참고: 위 코드를 실행하려면 같은 경로에 `HelloWorldAgentExecutor` 클래스가 정의된 `agent_executor.py` 파일이 함께 있어야 합니다.)*[cite: 4]
