@@ -53,7 +53,7 @@
 - 💡 **개념**: 비유와 그림으로 설명하는 핵심 내용
 - 🔧 **실습**: 직접 입력하고 실행해 보는 코드
 - ✍️ **과제**: 스스로 바꿔 보는 연습
-- ✅ **확인 퀴즈**: 정답은 [부록 D](AI_Basic_Appendix.md#부록-d-퀴즈-정답)에 있습니다
+- ✅ **확인 퀴즈**: 정답은 [부록 D](06_AI_Basic_Appendix.md#부록-d-퀴즈-정답)에 있습니다
 - ⚠️ **주의**: 자주 틀리거나 위험한 부분
 
 ### 실습 폴더 구조
@@ -79,9 +79,9 @@ ai_basic/
 
 | 파일 | 내용 | 교시 |
 |---|---|---|
-| [Day 1 — AI는 어떻게 배우는가](AI_Basic_Day1.md) | AI 발전사, 학습, 신경망, 토큰·임베딩, Transformer | 1~6교시 |
-| [Day 2 — GPT와 LLM 이해, API로 사용하기](AI_Basic_Day2.md) | LLM 원리, 모델 튜닝, API 기초, GPT·Claude API, 프롬프트 | 1~6교시 |
-| [Day 3 — AI Native 개발과 품질 자동화 입문](AI_Basic_Day3.md) | AI Native, AI 코드 리뷰어, 테스트, Git, CI, 종합 프로젝트 | 1~6교시 |
-| [부록](AI_Basic_Appendix.md) | 용어집, 오류 해결 가이드, 본 과정 연계표, 퀴즈 정답, 참고 자료 | — |
+| [Day 1 — AI는 어떻게 배우는가](03_AI_Basic_Day1.md) | AI 발전사, 학습, 신경망, 토큰·임베딩, Transformer | 1~6교시 |
+| [Day 2 — GPT와 LLM 이해, API로 사용하기](04_AI_Basic_Day2.md) | LLM 원리, 모델 튜닝, API 기초, GPT·Claude API, 프롬프트 | 1~6교시 |
+| [Day 3 — AI Native 개발과 품질 자동화 입문](05_AI_Basic_Day3.md) | AI Native, AI 코드 리뷰어, 테스트, Git, CI, 종합 프로젝트 | 1~6교시 |
+| [부록](06_AI_Basic_Appendix.md) | 용어집, 오류 해결 가이드, 본 과정 연계표, 퀴즈 정답, 참고 자료 | — |
 
-실습 코드는 [ai_basic](ai_basic/README.md) 폴더에 있습니다.
+실습 코드는 별도의 [실습 폴더 구조](#실습-폴더-구조)를 참고하세요.
