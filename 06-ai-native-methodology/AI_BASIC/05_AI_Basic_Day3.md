@@ -1,4 +1,4 @@
-> **AI 기초 사전 과정 강의 교안** · [← Day 2 — GPT와 LLM 이해, API로 사용하기](04_AI_Basic_Day2.md) · [📚 목차](AI_Basic.md) · [부록 →](06_AI_Basic_Appendix.md)
+> **AI 기초 사전 과정 강의 교안** · [← Day 2 — GPT와 LLM 이해, API로 사용하기](04_AI_Basic_Day2.md) · [📚 목차](02_AI_Basic.md) · [부록 →](06_AI_Basic_Appendix.md)
 
 # Day 3 — AI Native 개발과 품질 자동화 입문
 
