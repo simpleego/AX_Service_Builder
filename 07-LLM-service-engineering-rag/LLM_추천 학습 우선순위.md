@@ -16,7 +16,7 @@ Revolutionizing KTP Data Extraction: ID Card OCR with Gemini AI for Indonesia
 
 학습 이유: AI가 외부 지식을 검색하고 활용하는 기본 구조를 이해해야 합니다.
 
-2순위. ReAct와 펑션 콜링 에이전트
+# 2 순위. ReAct와 펑션 콜링 에이전트
 
 기초 필수
 
@@ -32,7 +32,7 @@ ReAct vs. naive prompt chaining on Llama Stack | Red Hat Developer
 
 학습 이유: RAG가 정보를 검색하는 기술이라면 ReAct는 AI가 상황을 판단하고 도구를 실행하는 구조를 이해하는 과정입니다.
 
-3순위. LangGraph
+# 3 순위. LangGraph
 
 핵심 기술
 
@@ -48,7 +48,7 @@ LangChain-LangGraph框架 应用实例\_python langgraph框架的案例-CSDN博�
 
 학습 이유: 복잡한 AI Agent를 안정적으로 설계하고 제어하는 핵심 기술입니다.
 
-4순위. MCP
+# 4 순위. MCP
 
 중요 기술
 
@@ -63,7 +63,7 @@ Securing the Model Context Protocol (MCP) : Architecture, Threat Modelling, and 
 
 학습 이유: 다양한 AI 애플리케이션과 외부 도구를 표준화된 방식으로 연결하는 구조를 이해합니다.
 
-5순위. 바이브 코딩 (Claude Code)
+# 5 순위. 바이브 코딩 (Claude Code)
 
 개발 역량
 
@@ -79,7 +79,7 @@ Reduce iOS Development Time by 60% with Claude Code | by Osman Demiröz | Mar, 2
 
 학습 이유: 앞에서 배운 RAG와 Agent 기술을 실제 서비스로 구현하는 능력을 키웁니다.
 
-6순위. CrewAI
+# 6 순위. CrewAI
 
 중급
 
@@ -94,7 +94,7 @@ CrewAI ile Otonom AI Ajanları: Çoklu Ajan Sistemlerinde Yeni Bir Dönem | by M
 
 학습 이유: 여러 AI 에이전트가 각자 역할을 수행하고 협력하는 구조를 쉽게 경험할 수 있습니다.
 
-7순위. smolagents
+# 7 순위. smolagents
 
 중급
 
@@ -109,7 +109,7 @@ CrewAI ile Otonom AI Ajanları: Çoklu Ajan Sistemlerinde Yeni Bir Dönem | by M
 
 학습 이유: 에이전트의 내부 동작 원리를 코드 중심으로 이해하는 데 적합합니다.
 
-8순위. n8n
+# 8 순위. n8n
 
 실무 자동화
 
@@ -125,7 +125,7 @@ Automate Your Tasks with n8n Workflow Automation | by Bagus Isrovi | inside-mete
 
 학습 이유: 개발한 AI 기능을 실제 업무 프로세스와 연결하는 방법을 배웁니다.
 
-9순위. A2A 프로토콜
+# 9 순위. A2A 프로토콜
 
 심화
 
@@ -140,7 +140,7 @@ How Google A2A Protocol Actually Works: From Basic Concepts to Production | Tric
 
 학습 이유: 개별 에이전트를 넘어 서로 다른 에이전트 시스템이 협업하는 구조를 이해합니다.
 
-10순위. 오픈클로 (OpenClaw)
+# 10 순위. 오픈클로 (OpenClaw)
 
 최종 프로젝트
 
