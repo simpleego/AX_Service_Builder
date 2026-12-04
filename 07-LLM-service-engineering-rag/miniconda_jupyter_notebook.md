@@ -18,12 +18,12 @@
 
 ### 상황별 선택 기준
 
-- * **미니콘다(Miniconda)를 추천하는 경우**
+- **미니콘다(Miniconda)를 추천하는 경우**
   * 웹 개발(FastAPI, Django 등), AI 엔지니어링 등 프로젝트별로 필요한 라이브러리만 깔끔하게 격리해 설치하고 싶을 때
   * SSD 저장 공간을 아끼고 빠르고 가벼운 개발 환경을 선호할 때
   * 리눅스(Ubuntu) 서버나 Docker 컨테이너, CLI 터미널 환경에 익숙할 때
   * *(참고: 미니콘다 설치 후에도 `conda install anaconda-navigator` 명령어로 GUI를 따로 추가할 수 있습니다.)*
-- * **아나콘다(Anaconda)를 추천하는 경우**
+- **아나콘다(Anaconda)를 추천하는 경우**
   * 터미널 명령어 입력이 익숙하지 않은 입문자가 GUI(Anaconda Navigator)로 Jupyter Notebook, Spyder 등을 바로 실행하고 싶을 때
   * 인터넷 연결이 제한된 오프라인 환경에서 주요 데이터 분석 라이브러리를 한 번에 세팅해야 할 때
 
