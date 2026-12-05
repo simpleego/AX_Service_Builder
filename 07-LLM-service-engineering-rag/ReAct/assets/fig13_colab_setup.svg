@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" height="456" viewBox="0 0 1000 456" width="1000">
+  <defs>
+    <marker id="ah-blue" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#2F6FEB"/>
+    </marker>
+    <marker id="ah-green" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0E8A63"/>
+    </marker>
+    <marker id="ah-amber" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#B26A00"/>
+    </marker>
+    <marker id="ah-purple" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5B49B8"/>
+    </marker>
+    <marker id="ah-ink" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#171A21"/>
+    </marker>
+    <marker id="ah-red" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#C0392B"/>
+    </marker>
+    <marker id="ah-teal" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0F7C86"/>
+    </marker>
+    <marker id="ah-muted" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5A6472"/>
+    </marker>
+    <filter height="160%" id="sh" width="150%" x="-20%" y="-20%">
+      <feDropShadow dx="0" dy="2" flood-color="#1B2540" flood-opacity="0.10" stdDeviation="3.2"/>
+    </filter>
+  </defs>
+  <rect fill="#FFFFFF" height="456" width="1000"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="19" font-weight="700" opacity="1" text-anchor="start" x="40" y="42">실습 준비: 코랩에서 5분</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="400" opacity="1" text-anchor="start" x="40" y="68">로컬 설치 없이 브라우저만 있으면 된다. API 키만 준비하면 끝.</text>
+  <circle cx="66" cy="118" fill="#2F6FEB" r="12" stroke="#2F6FEB" stroke-width="1.4"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" opacity="1" text-anchor="middle" x="66" y="122.3">1</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="start" x="90" y="123">노트북 열기</text>
+  <text fill="#5A6472" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.6" font-weight="400" opacity="1" text-anchor="start" x="90" y="142">colab.research.google.com</text>
+  <path d="M 66 132 L 66 154" fill="none" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+  <circle cx="66" cy="180" fill="#2F6FEB" r="12" stroke="#2F6FEB" stroke-width="1.4"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" opacity="1" text-anchor="middle" x="66" y="184.3">2</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="start" x="90" y="185">API 키 등록</text>
+  <text fill="#5A6472" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.6" font-weight="400" opacity="1" text-anchor="start" x="90" y="204">왼쪽 🔑 → OPENAI_API_KEY</text>
+  <path d="M 66 194 L 66 216" fill="none" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+  <circle cx="66" cy="242" fill="#2F6FEB" r="12" stroke="#2F6FEB" stroke-width="1.4"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" opacity="1" text-anchor="middle" x="66" y="246.3">3</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="start" x="90" y="247">패키지 설치</text>
+  <text fill="#5A6472" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.6" font-weight="400" opacity="1" text-anchor="start" x="90" y="266">pip install openai gradio</text>
+  <path d="M 66 256 L 66 278" fill="none" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+  <circle cx="66" cy="304" fill="#2F6FEB" r="12" stroke="#2F6FEB" stroke-width="1.4"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" opacity="1" text-anchor="middle" x="66" y="308.3">4</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="start" x="90" y="309">코드 실행</text>
+  <text fill="#5A6472" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.6" font-weight="400" opacity="1" text-anchor="start" x="90" y="328">셀을 위에서부터 실행</text>
+  <path d="M 66 318 L 66 340" fill="none" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+  <circle cx="66" cy="366" fill="#2F6FEB" r="12" stroke="#2F6FEB" stroke-width="1.4"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" opacity="1" text-anchor="middle" x="66" y="370.3">5</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="start" x="90" y="371">데모 공유</text>
+  <text fill="#5A6472" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.6" font-weight="400" opacity="1" text-anchor="start" x="90" y="390">launch(share=True)의 링크</text>
+  <rect fill="#20232B" height="210" opacity="1" rx="14" width="580" x="380" y="90"/>
+  <text fill="#8FD3B6" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="404" y="122">content/</text>
+  <text fill="#E8EAF0" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="404" y="144">├── data/</text>
+  <text fill="#E8EAF0" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="404" y="166">│   ├── docs.json          # 사내 문서 12건</text>
+  <text fill="#E8EAF0" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="404" y="188">│   └── orders.csv         # 주문 8건 (가상 DB)</text>
+  <text fill="#E8EAF0" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="404" y="210">├── react_agent.py</text>
+  <text fill="#E8EAF0" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="404" y="232">└── app.py</text>
+  <rect fill="#FDF2DE" height="110" opacity="1" rx="12" stroke="#B26A00" stroke-width="1.4" width="580" x="380" y="320"/>
+  <text fill="#B26A00" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12" font-weight="700" opacity="1" text-anchor="start" x="400" y="346">주의: API 키는 코드에 쓰지 않는다</text>
+  <text fill="#171A21" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.6" font-weight="400" opacity="1" text-anchor="start" x="400" y="368">from google.colab import userdata</text>
+  <text fill="#171A21" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.6" font-weight="400" opacity="1" text-anchor="start" x="400" y="385">client = OpenAI(api_key=userdata.get("OPENAI_API_KEY"))</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.4" font-weight="400" opacity="1" text-anchor="start" x="400" y="414">노트북을 공유해도 키는 함께 가지 않는다.</text>
+</svg>

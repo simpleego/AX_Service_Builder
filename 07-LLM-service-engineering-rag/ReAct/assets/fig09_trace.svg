@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" height="660" viewBox="0 0 1060 660" width="1060">
+  <defs>
+    <marker id="ah-blue" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#2F6FEB"/>
+    </marker>
+    <marker id="ah-green" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0E8A63"/>
+    </marker>
+    <marker id="ah-amber" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#B26A00"/>
+    </marker>
+    <marker id="ah-purple" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5B49B8"/>
+    </marker>
+    <marker id="ah-ink" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#171A21"/>
+    </marker>
+    <marker id="ah-red" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#C0392B"/>
+    </marker>
+    <marker id="ah-teal" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0F7C86"/>
+    </marker>
+    <marker id="ah-muted" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5A6472"/>
+    </marker>
+    <filter height="160%" id="sh" width="150%" x="-20%" y="-20%">
+      <feDropShadow dx="0" dy="2" flood-color="#1B2540" flood-opacity="0.10" stdDeviation="3.2"/>
+    </filter>
+  </defs>
+  <rect fill="#FFFFFF" height="660" width="1060"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="19" font-weight="700" opacity="1" text-anchor="start" x="40" y="42">실행 트레이스 읽는 법</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="400" opacity="1" text-anchor="start" x="40" y="68">같은 질문도 스텝마다 프롬프트가 길어진다. 로그를 읽을 줄 알면 디버깅이 쉬워진다.</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="118" opacity="1" rx="13" stroke="#D7DEEC" stroke-width="1.3" width="580" x="40" y="96"/>
+  <rect fill="#2F6FEB" height="118" opacity="1" rx="2" width="4" x="40" y="96"/>
+  <circle cx="72" cy="122" fill="#2F6FEB" r="12" stroke="#2F6FEB" stroke-width="1.4"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" opacity="1" text-anchor="middle" x="72" y="126.3">1</text>
+  <text fill="#2F6FEB" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.4" font-weight="700" opacity="1" text-anchor="start" x="94" y="127">Thought</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="70" y="154">질문이 두 개로 나뉜다. 먼저 반품 규정을 찾자.</text>
+  <text fill="#B26A00" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="70" y="176">Action: search_docs("반품 규정")</text>
+  <text fill="#0E8A63" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="70" y="196">Observation: 반품은 수령 후 7일 이내…</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="118" opacity="1" rx="13" stroke="#D7DEEC" stroke-width="1.3" width="580" x="40" y="226"/>
+  <rect fill="#2F6FEB" height="118" opacity="1" rx="2" width="4" x="40" y="226"/>
+  <circle cx="72" cy="252" fill="#2F6FEB" r="12" stroke="#2F6FEB" stroke-width="1.4"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" opacity="1" text-anchor="middle" x="72" y="256.3">2</text>
+  <text fill="#2F6FEB" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.4" font-weight="700" opacity="1" text-anchor="start" x="94" y="257">Thought</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="70" y="284">규정은 확인했다. 이제 금액 계산이 필요하다.</text>
+  <text fill="#B26A00" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="70" y="306">Action: calculate("30000 * 2")</text>
+  <text fill="#0E8A63" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="70" y="326">Observation: 60000</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="118" opacity="1" rx="13" stroke="#D7DEEC" stroke-width="1.3" width="580" x="40" y="356"/>
+  <rect fill="#0E8A63" height="118" opacity="1" rx="2" width="4" x="40" y="356"/>
+  <circle cx="72" cy="382" fill="#0E8A63" r="12" stroke="#0E8A63" stroke-width="1.4"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" opacity="1" text-anchor="middle" x="72" y="386.3">3</text>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.4" font-weight="700" opacity="1" text-anchor="start" x="94" y="387">Final</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="70" y="414">두 가지 모두 확인했다.</text>
+  <text fill="#B26A00" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="70" y="436">Final Answer: 반품은 7일 이내이며,</text>
+  <text fill="#5A6472" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="70" y="456">총액은 60,000원입니다.</text>
+  <rect fill="#FAFBFD" height="500" opacity="1" rx="14" stroke="#D7DEEC" stroke-width="1.2" width="370" x="650" y="96"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.4" font-weight="700" opacity="1" text-anchor="start" x="670" y="124">스텝별 프롬프트 토큰 (누적)</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.4" font-weight="400" opacity="1" text-anchor="start" x="670" y="144">system + 이력 + 관찰이 모두 다시 들어간다</text>
+  <rect fill="#2F6FEB" height="105.0" opacity="0.85" rx="6" width="52" x="700" y="415.0"/>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="700" opacity="1" text-anchor="middle" x="726" y="407.0">420</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.2" font-weight="400" opacity="1" text-anchor="middle" x="726" y="538">step 1</text>
+  <rect fill="#2F6FEB" height="172.5" opacity="0.85" rx="6" width="52" x="776" y="347.5"/>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="700" opacity="1" text-anchor="middle" x="802" y="339.5">690</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.2" font-weight="400" opacity="1" text-anchor="middle" x="802" y="538">step 2</text>
+  <rect fill="#2F6FEB" height="219.99999999999997" opacity="0.85" rx="6" width="52" x="852" y="300.0"/>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="700" opacity="1" text-anchor="middle" x="878" y="292.0">880</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.2" font-weight="400" opacity="1" text-anchor="middle" x="878" y="538">step 3</text>
+  <rect fill="#5B49B8" height="270.0" opacity="0.85" rx="6" width="52" x="928" y="250.0"/>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="700" opacity="1" text-anchor="middle" x="954" y="242.0">1080</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.2" font-weight="400" opacity="1" text-anchor="middle" x="954" y="538">step 4</text>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.2" x1="700" x2="990" y1="520" y2="520"/>
+  <path d="M 700 250 L 990 250" fill="none" opacity="1" stroke="#C0392B" stroke-dasharray="4 4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+  <text fill="#C0392B" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10" font-weight="400" opacity="1" text-anchor="end" x="994" y="254">한도</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="670" y="570">관찰이 쌓일수록 비용과 지연이 늘어난다.</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11" font-weight="600" opacity="1" text-anchor="start" x="670" y="588">→ max_steps, 관찰 요약, 오래된 턴 잘라내기가 필요하다.</text>
+</svg>

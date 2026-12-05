@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" height="648" viewBox="0 0 980 648" width="980">
+  <defs>
+    <marker id="ah-blue" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#2F6FEB"/>
+    </marker>
+    <marker id="ah-green" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0E8A63"/>
+    </marker>
+    <marker id="ah-amber" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#B26A00"/>
+    </marker>
+    <marker id="ah-purple" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5B49B8"/>
+    </marker>
+    <marker id="ah-ink" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#171A21"/>
+    </marker>
+    <marker id="ah-red" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#C0392B"/>
+    </marker>
+    <marker id="ah-teal" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0F7C86"/>
+    </marker>
+    <marker id="ah-muted" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5A6472"/>
+    </marker>
+    <filter height="160%" id="sh" width="150%" x="-20%" y="-20%">
+      <feDropShadow dx="0" dy="2" flood-color="#1B2540" flood-opacity="0.10" stdDeviation="3.2"/>
+    </filter>
+  </defs>
+  <rect fill="#FFFFFF" height="648" width="980"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="19" font-weight="700" opacity="1" text-anchor="start" x="40" y="42">펑션 콜링: 누가 무엇을 하는가</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="400" opacity="1" text-anchor="start" x="40" y="68">모델은 "함수를 부르겠다"는 JSON만 만들고, 실제 실행은 내 코드가 한다.</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="62" opacity="1" rx="11" stroke="#D7DEEC" stroke-width="1.4" width="200" x="10" y="84"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="middle" x="110.0" y="106">앱 코드 (Python)</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.4" font-weight="400" opacity="1" text-anchor="middle" x="110.0" y="126">messages 관리</text>
+  <path d="M 110 146 L 110 596" fill="none" opacity="1" stroke="#5A6472" stroke-dasharray="4 5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="62" opacity="1" rx="11" stroke="#D7DEEC" stroke-width="1.4" width="200" x="310" y="84"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="middle" x="410.0" y="106">LLM</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.4" font-weight="400" opacity="1" text-anchor="middle" x="410.0" y="126">tool_calls 생성</text>
+  <path d="M 410 146 L 410 596" fill="none" opacity="1" stroke="#5A6472" stroke-dasharray="4 5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="62" opacity="1" rx="11" stroke="#D7DEEC" stroke-width="1.4" width="200" x="640" y="84"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="middle" x="740.0" y="106">도구 함수</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.4" font-weight="400" opacity="1" text-anchor="middle" x="740.0" y="126">실제 실행</text>
+  <path d="M 740 146 L 740 596" fill="none" opacity="1" stroke="#5A6472" stroke-dasharray="4 5" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2"/>
+  <line marker-end="url(#ah-blue)" opacity="1" stroke="#2F6FEB" stroke-linecap="round" stroke-width="1.8" x1="114" x2="464" y1="186" y2="186"/>
+  <text fill="#2F6FEB" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.2" font-weight="600" opacity="1" text-anchor="middle" x="289.0" y="177">① 요청 + tools 스키마</text>
+  <line marker-end="url(#ah-green)" opacity="1" stroke="#0E8A63" stroke-dasharray="6 4" stroke-linecap="round" stroke-width="1.8" x1="466" x2="116" y1="242" y2="242"/>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.2" font-weight="600" opacity="1" text-anchor="middle" x="291.0" y="233">② tool_calls [ {name, arguments} ]</text>
+  <line marker-end="url(#ah-amber)" opacity="1" stroke="#B26A00" stroke-linecap="round" stroke-width="1.8" x1="114" x2="794" y1="298" y2="298"/>
+  <text fill="#B26A00" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.2" font-weight="600" opacity="1" text-anchor="middle" x="454.0" y="289">③ json.loads → 함수 실행</text>
+  <line marker-end="url(#ah-green)" opacity="1" stroke="#0E8A63" stroke-dasharray="6 4" stroke-linecap="round" stroke-width="1.8" x1="796" x2="116" y1="348" y2="348"/>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.2" font-weight="600" opacity="1" text-anchor="middle" x="456.0" y="339">④ 반환값 (str/dict)</text>
+  <line marker-end="url(#ah-blue)" opacity="1" stroke="#2F6FEB" stroke-linecap="round" stroke-width="1.8" x1="114" x2="464" y1="412" y2="412"/>
+  <text fill="#2F6FEB" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.2" font-weight="600" opacity="1" text-anchor="middle" x="289.0" y="403">⑤ role=tool 메시지 추가 후 재요청</text>
+  <line marker-end="url(#ah-green)" opacity="1" stroke="#0E8A63" stroke-dasharray="6 4" stroke-linecap="round" stroke-width="1.8" x1="466" x2="116" y1="474" y2="474"/>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.2" font-weight="600" opacity="1" text-anchor="middle" x="291.0" y="465">⑥ 최종 답변 (tool_calls 없음)</text>
+  <path d="M 102 512 L 64 512 L 64 556 L 102 556" fill="none" marker-end="url(#ah-purple)" opacity="1" stroke="#5B49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+  <text fill="#5B49B8" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.2" font-weight="400" opacity="1" text-anchor="start" x="40" y="536">tool_calls가</text>
+  <text fill="#5B49B8" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.2" font-weight="400" opacity="1" text-anchor="start" x="40" y="550">빈 배열이면 종료</text>
+  <rect fill="#F4F7FC" height="30" opacity="1" rx="8" stroke="#D7DEEC" stroke-width="1" width="900" x="40" y="604"/>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="56" y="624">핵심: 모델은 실행하지 않는다. 모델은 "무엇을 어떤 인자로 부를지"만 JSON으로 알려준다.</text>
+</svg>

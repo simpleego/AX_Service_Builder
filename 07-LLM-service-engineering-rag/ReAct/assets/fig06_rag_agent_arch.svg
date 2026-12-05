@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" height="676" viewBox="0 0 1060 676" width="1060">
+  <defs>
+    <marker id="ah-blue" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#2F6FEB"/>
+    </marker>
+    <marker id="ah-green" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0E8A63"/>
+    </marker>
+    <marker id="ah-amber" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#B26A00"/>
+    </marker>
+    <marker id="ah-purple" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5B49B8"/>
+    </marker>
+    <marker id="ah-ink" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#171A21"/>
+    </marker>
+    <marker id="ah-red" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#C0392B"/>
+    </marker>
+    <marker id="ah-teal" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0F7C86"/>
+    </marker>
+    <marker id="ah-muted" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5A6472"/>
+    </marker>
+    <filter height="160%" id="sh" width="150%" x="-20%" y="-20%">
+      <feDropShadow dx="0" dy="2" flood-color="#1B2540" flood-opacity="0.10" stdDeviation="3.2"/>
+    </filter>
+  </defs>
+  <rect fill="#FFFFFF" height="676" width="1060"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="19" font-weight="700" opacity="1" text-anchor="start" x="40" y="42">ReAct RAG 에이전트의 구성 요소</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="400" opacity="1" text-anchor="start" x="40" y="68">판단은 LLM이, 실행은 Python 함수가, 기억은 메시지 리스트가 담당한다.</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="68" opacity="1" rx="12" stroke="#D7DEEC" stroke-width="1.4" width="132" x="40" y="118"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13.5" font-weight="700" opacity="1" text-anchor="middle" x="106" y="146">사용자</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="400" opacity="1" text-anchor="middle" x="106" y="166">Gradio UI</text>
+  <rect fill="#FAFBFD" height="400" opacity="1" rx="16" stroke="#D7DEEC" stroke-width="1.4" width="452" x="240" y="80"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13.5" font-weight="700" opacity="1" text-anchor="start" x="262" y="108">에이전트 코어 (Python)</text>
+  <rect fill="#E9F0FE" filter="url(#sh)" height="56" opacity="1" rx="11" stroke="#2F6FEB" stroke-width="1.5" width="180" x="262" y="124"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13.5" font-weight="700" opacity="1" text-anchor="middle" x="352.0" y="156.86">① 프롬프트 조립</text>
+  <rect fill="#E9F0FE" filter="url(#sh)" height="56" opacity="1" rx="11" stroke="#2F6FEB" stroke-width="1.5" width="180" x="262" y="204"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13.5" font-weight="700" opacity="1" text-anchor="middle" x="352.0" y="236.86">② LLM 호출</text>
+  <rect fill="#EDEAFB" filter="url(#sh)" height="56" opacity="1" rx="11" stroke="#5B49B8" stroke-width="1.5" width="180" x="262" y="284"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13.5" font-weight="700" opacity="1" text-anchor="middle" x="352.0" y="316.86">③ ReAct 파서</text>
+  <rect fill="#EDEAFB" filter="url(#sh)" height="56" opacity="1" rx="11" stroke="#5B49B8" stroke-width="1.5" width="180" x="262" y="364"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13.5" font-weight="700" opacity="1" text-anchor="middle" x="352.0" y="396.86">④ 루프 제어</text>
+  <line marker-end="url(#ah-blue)" opacity="1" stroke="#2F6FEB" stroke-linecap="round" stroke-width="1.6" x1="352" x2="352" y1="182" y2="202"/>
+  <line marker-end="url(#ah-blue)" opacity="1" stroke="#2F6FEB" stroke-linecap="round" stroke-width="1.6" x1="352" x2="352" y1="262" y2="282"/>
+  <line marker-end="url(#ah-purple)" opacity="1" stroke="#5B49B8" stroke-linecap="round" stroke-width="1.6" x1="352" x2="352" y1="342" y2="362"/>
+  <path d="M 442 392 L 456 392 L 456 152 L 444 152" fill="none" marker-end="url(#ah-purple)" opacity="1" stroke="#5B49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+  <rect fill="#FFFFFF" height="150" opacity="1" rx="12" stroke="#D7DEEC" stroke-width="1.2" width="198" x="470" y="124"/>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12" font-weight="700" opacity="1" text-anchor="start" x="486" y="148">메시지 이력</text>
+  <text fill="#8A94A6" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.4" font-weight="400" opacity="1" text-anchor="start" x="486" y="172">system</text>
+  <text fill="#8A94A6" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.4" font-weight="400" opacity="1" text-anchor="start" x="486" y="187">user: 질문</text>
+  <text fill="#8A94A6" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.4" font-weight="400" opacity="1" text-anchor="start" x="486" y="202">assistant: Thought…</text>
+  <text fill="#8A94A6" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.4" font-weight="400" opacity="1" text-anchor="start" x="486" y="217">user: Observation…</text>
+  <line marker-end="url(#ah-ink)" opacity="1" stroke="#171A21" stroke-linecap="round" stroke-width="1.8" x1="174" x2="256" y1="152" y2="152"/>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="400" opacity="1" text-anchor="middle" x="215" y="144">질문</text>
+  <rect fill="#FDF2DE" height="180" opacity="1" rx="14" stroke="#B26A00" stroke-width="1.4" width="300" x="720" y="240"/>
+  <text fill="#B26A00" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.5" font-weight="700" opacity="1" text-anchor="start" x="738" y="266">도구 (Tools)</text>
+  <rect fill="#FFFFFF" height="34" opacity="1" rx="8" stroke="#D7DEEC" stroke-width="1" width="268" x="736" y="278"/>
+  <text fill="#171A21" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="748" y="300">search_docs(query)</text>
+  <rect fill="#FFFFFF" height="34" opacity="1" rx="8" stroke="#D7DEEC" stroke-width="1" width="268" x="736" y="318"/>
+  <text fill="#171A21" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="748" y="340">lookup_order(order_id)</text>
+  <rect fill="#FFFFFF" height="34" opacity="1" rx="8" stroke="#D7DEEC" stroke-width="1" width="268" x="736" y="358"/>
+  <text fill="#171A21" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="748" y="380">calculate(expr)</text>
+  <line marker-end="url(#ah-amber)" opacity="1" stroke="#B26A00" stroke-linecap="round" stroke-width="1.8" x1="444" x2="716" y1="312" y2="312"/>
+  <text fill="#B26A00" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.8" font-weight="600" opacity="1" text-anchor="middle" x="580" y="304">Action: 도구 호출</text>
+  <line marker-end="url(#ah-green)" opacity="1" stroke="#0E8A63" stroke-dasharray="5 4" stroke-linecap="round" stroke-width="1.6" x1="718" x2="672" y1="266" y2="266"/>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="9.5" font-weight="400" opacity="1" text-anchor="end" x="676" y="258">Obs</text>
+  <rect fill="#E3F5EE" height="148" opacity="1" rx="14" stroke="#0E8A63" stroke-width="1.4" width="300" x="720" y="444"/>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.5" font-weight="700" opacity="1" text-anchor="start" x="738" y="470">리소스</text>
+  <rect fill="#FFFFFF" height="30" opacity="1" rx="8" stroke="#D7DEEC" stroke-width="1" width="268" x="736" y="482"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.2" font-weight="400" opacity="1" text-anchor="start" x="748" y="502">벡터 DB (문서 청크)</text>
+  <rect fill="#FFFFFF" height="30" opacity="1" rx="8" stroke="#D7DEEC" stroke-width="1" width="268" x="736" y="518"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.2" font-weight="400" opacity="1" text-anchor="start" x="748" y="538">주문 CSV (가상 DB)</text>
+  <rect fill="#FFFFFF" height="30" opacity="1" rx="8" stroke="#D7DEEC" stroke-width="1" width="268" x="736" y="554"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.2" font-weight="400" opacity="1" text-anchor="start" x="748" y="574">Python ast (안전 계산)</text>
+  <line marker-end="url(#ah-green)" opacity="1" stroke="#0E8A63" stroke-linecap="round" stroke-width="1.6" x1="870" x2="870" y1="422" y2="440"/>
+  <rect fill="#F4F7FC" height="62" opacity="1" rx="12" stroke="#D7DEEC" stroke-width="1.1" width="980" x="40" y="612"/>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12" font-weight="400" opacity="1" text-anchor="start" x="60" y="638">실선 = 요청이 흘러가는 방향     점선 = 결과(Observation)가 되돌아오는 방향</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12" font-weight="600" opacity="1" text-anchor="start" x="60" y="660">에이전트의 "지능"은 ② LLM에, "능력"은 도구에, "기억"은 메시지 리스트에 있다.</text>
+</svg>

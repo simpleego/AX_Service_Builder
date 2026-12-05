@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" height="440" viewBox="0 0 1000 440" width="1000">
+  <defs>
+    <marker id="ah-blue" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#2F6FEB"/>
+    </marker>
+    <marker id="ah-green" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0E8A63"/>
+    </marker>
+    <marker id="ah-amber" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#B26A00"/>
+    </marker>
+    <marker id="ah-purple" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5B49B8"/>
+    </marker>
+    <marker id="ah-ink" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#171A21"/>
+    </marker>
+    <marker id="ah-red" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#C0392B"/>
+    </marker>
+    <marker id="ah-teal" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0F7C86"/>
+    </marker>
+    <marker id="ah-muted" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5A6472"/>
+    </marker>
+    <filter height="160%" id="sh" width="150%" x="-20%" y="-20%">
+      <feDropShadow dx="0" dy="2" flood-color="#1B2540" flood-opacity="0.10" stdDeviation="3.2"/>
+    </filter>
+  </defs>
+  <rect fill="#FFFFFF" height="440" width="1000"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="19" font-weight="700" opacity="1" text-anchor="start" x="40" y="40">임베딩 공간에서의 유사도 검색</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="400" opacity="1" text-anchor="start" x="40" y="66">의미가 비슷한 문장은 가까운 벡터가 된다. 검색은 가장 가까운 이웃 찾기다.</text>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.2" x1="120" x2="566" y1="372" y2="372"/>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.2" x1="120" x2="120" y1="372" y2="112"/>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="400" opacity="1" text-anchor="end" x="566" y="372">차원 1</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="400" opacity="1" text-anchor="end" x="110" y="112">차원 2</text>
+  <line marker-end="url(#ah-red)" opacity="1" stroke="#C0392B" stroke-linecap="round" stroke-width="2.4" x1="120" x2="415.2" y1="372" y2="163.20000000000002"/>
+  <text fill="#C0392B" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12" font-weight="700" opacity="1" text-anchor="end" x="407.2" y="153.20000000000002">질문 벡터</text>
+  <line marker-end="url(#ah-blue)" opacity="0.5" stroke="#2F6FEB" stroke-linecap="round" stroke-width="1.6" x1="120" x2="429.6" y1="372" y2="192.0"/>
+  <circle cx="429.6" cy="192.0" fill="#2F6FEB" r="7" stroke="#FFFFFF" stroke-width="2"/>
+  <line marker-end="url(#ah-blue)" opacity="0.5" stroke="#2F6FEB" stroke-linecap="round" stroke-width="1.6" x1="120" x2="343.2" y1="372" y2="105.60000000000002"/>
+  <circle cx="343.2" cy="105.60000000000002" fill="#2F6FEB" r="7" stroke="#FFFFFF" stroke-width="2"/>
+  <line marker-end="url(#ah-blue)" opacity="0.5" stroke="#2F6FEB" stroke-linecap="round" stroke-width="1.6" x1="120" x2="228.0" y1="372" y2="256.8"/>
+  <circle cx="228.0" cy="256.8" fill="#2F6FEB" r="7" stroke="#FFFFFF" stroke-width="2"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.3" font-weight="400" opacity="1" text-anchor="start" x="445.6" y="194.0">문서 A</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.3" font-weight="400" opacity="1" text-anchor="start" x="445.6" y="209.0">반품은 7일 이내</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.3" font-weight="400" opacity="1" text-anchor="start" x="355.2" y="91.60000000000002">문서 B</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.3" font-weight="400" opacity="1" text-anchor="start" x="355.2" y="106.60000000000002">교환 배송비</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.3" font-weight="400" opacity="1" text-anchor="start" x="240.0" y="250.8">문서 C</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.3" font-weight="400" opacity="1" text-anchor="start" x="240.0" y="265.8">회원 등급</text>
+  <path d="M 174 372 A 54 54 0 0 0 164.09 340.82" fill="none" stroke="#B26A00" stroke-width="1.4"/>
+  <text fill="#B26A00" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12" font-weight="700" opacity="1" text-anchor="start" x="180" y="360">θ</text>
+  <rect fill="#F4F7FC" height="276" opacity="1" rx="14" stroke="#D7DEEC" stroke-width="1.2" width="360" x="600" y="96"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="14" font-weight="700" opacity="1" text-anchor="start" x="620" y="126">코사인 유사도</text>
+  <text fill="#171A21" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="12.5" font-weight="400" opacity="1" text-anchor="start" x="620" y="154">cos(θ) = (A·B) / (|A||B|)</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.6" font-weight="400" opacity="1" text-anchor="start" x="620" y="186">· 값이 1에 가까울수록 의미가 유사하다</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.6" font-weight="400" opacity="1" text-anchor="start" x="620" y="204">· 길이가 아니라 방향을 비교한다</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.6" font-weight="400" opacity="1" text-anchor="start" x="620" y="222">· 벡터를 정규화하면 내적과 같아진다</text>
+  <rect fill="#FFFFFF" height="104" opacity="1" rx="10" stroke="#D7DEEC" stroke-width="1.1" width="320" x="620" y="248"/>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="700" opacity="1" text-anchor="start" x="636" y="272">검색 결과 (top-3)</text>
+  <text fill="#171A21" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="12" font-weight="400" opacity="1" text-anchor="start" x="636" y="296">1. 문서 A      0.94</text>
+  <text fill="#171A21" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="12" font-weight="400" opacity="1" text-anchor="start" x="636" y="318">2. 문서 B      0.81</text>
+  <text fill="#8A94A6" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="12" font-weight="400" opacity="1" text-anchor="start" x="636" y="340">3. 문서 C      0.42</text>
+</svg>

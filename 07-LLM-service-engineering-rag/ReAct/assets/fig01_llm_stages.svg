@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" height="458" viewBox="0 0 1060 458" width="1060">
+  <defs>
+    <marker id="ah-blue" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#2F6FEB"/>
+    </marker>
+    <marker id="ah-green" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0E8A63"/>
+    </marker>
+    <marker id="ah-amber" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#B26A00"/>
+    </marker>
+    <marker id="ah-purple" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5B49B8"/>
+    </marker>
+    <marker id="ah-ink" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#171A21"/>
+    </marker>
+    <marker id="ah-red" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#C0392B"/>
+    </marker>
+    <marker id="ah-teal" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0F7C86"/>
+    </marker>
+    <marker id="ah-muted" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5A6472"/>
+    </marker>
+    <filter height="160%" id="sh" width="150%" x="-20%" y="-20%">
+      <feDropShadow dx="0" dy="2" flood-color="#1B2540" flood-opacity="0.10" stdDeviation="3.2"/>
+    </filter>
+  </defs>
+  <rect fill="#FFFFFF" height="458" width="1060"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="19" font-weight="700" opacity="1" text-anchor="start" x="40" y="44">LLM 애플리케이션의 3단계</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="400" opacity="1" text-anchor="start" x="40" y="70">지식의 범위는 파라미터 → 검색된 문서 → 실행 중 얻은 관찰로 확장된다</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="336" opacity="1" rx="16" stroke="#D7DEEC" stroke-width="1.4" width="300" x="40" y="96"/>
+  <rect fill="#2F6FEB" height="5" opacity="1" rx="2.5" width="300" x="40" y="96"/>
+  <text fill="#2F6FEB" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" opacity="1" text-anchor="start" x="62" y="134">STAGE 1</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="21" font-weight="700" opacity="1" text-anchor="start" x="62" y="168">LLM 단독</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.5" font-weight="400" opacity="1" text-anchor="start" x="62" y="192">학습된 지식만으로 답한다</text>
+  <rect fill="#E7EAF0" height="36" opacity="1" rx="9" stroke="#D7DEEC" stroke-width="1.2" width="256" x="62" y="216"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="600" opacity="1" text-anchor="middle" x="190.0" y="239">질문</text>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.5" x1="190" x2="190" y1="254" y2="268"/>
+  <rect fill="#E9F0FE" height="36" opacity="1" rx="9" stroke="#2F6FEB" stroke-width="1.2" width="256" x="62" y="270"/>
+  <text fill="#2F6FEB" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="600" opacity="1" text-anchor="middle" x="190.0" y="293">LLM · 내부 파라미터</text>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.5" x1="190" x2="190" y1="308" y2="322"/>
+  <rect fill="#E7EAF0" height="36" opacity="1" rx="9" stroke="#D7DEEC" stroke-width="1.2" width="256" x="62" y="324"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="600" opacity="1" text-anchor="middle" x="190.0" y="347">답변</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.8" font-weight="400" opacity="1" text-anchor="start" x="62" y="392">학습 시점 이후 정보와</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.8" font-weight="400" opacity="1" text-anchor="start" x="62" y="409">사내 문서는 알지 못한다.</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="336" opacity="1" rx="16" stroke="#D7DEEC" stroke-width="1.4" width="300" x="380" y="96"/>
+  <rect fill="#0E8A63" height="5" opacity="1" rx="2.5" width="300" x="380" y="96"/>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" opacity="1" text-anchor="start" x="402" y="134">STAGE 2</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="21" font-weight="700" opacity="1" text-anchor="start" x="402" y="168">RAG</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.5" font-weight="400" opacity="1" text-anchor="start" x="402" y="192">관련 문서를 찾아 프롬프트에 넣는다</text>
+  <rect fill="#E7EAF0" height="36" opacity="1" rx="9" stroke="#D7DEEC" stroke-width="1.2" width="256" x="402" y="216"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="600" opacity="1" text-anchor="middle" x="530.0" y="239">질문</text>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.5" x1="530" x2="530" y1="254" y2="268"/>
+  <rect fill="#E3F5EE" height="36" opacity="1" rx="9" stroke="#0E8A63" stroke-width="1.2" width="256" x="402" y="270"/>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="600" opacity="1" text-anchor="middle" x="530.0" y="293">벡터 검색 → 관련 문서</text>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.5" x1="530" x2="530" y1="308" y2="322"/>
+  <rect fill="#E7EAF0" height="36" opacity="1" rx="9" stroke="#D7DEEC" stroke-width="1.2" width="256" x="402" y="324"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="600" opacity="1" text-anchor="middle" x="530.0" y="347">LLM + 문서 → 답변</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.8" font-weight="400" opacity="1" text-anchor="start" x="402" y="392">근거 있는 답변이 가능하지만</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.8" font-weight="400" opacity="1" text-anchor="start" x="402" y="409">검색은 한 번, 순서가 고정이다.</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="336" opacity="1" rx="16" stroke="#D7DEEC" stroke-width="1.4" width="300" x="720" y="96"/>
+  <rect fill="#5B49B8" height="5" opacity="1" rx="2.5" width="300" x="720" y="96"/>
+  <text fill="#5B49B8" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" opacity="1" text-anchor="start" x="742" y="134">STAGE 3</text>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="21" font-weight="700" opacity="1" text-anchor="start" x="742" y="168">Agent</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.5" font-weight="400" opacity="1" text-anchor="start" x="742" y="192">도구를 골라 여러 번 시도한다</text>
+  <rect fill="#E7EAF0" height="36" opacity="1" rx="9" stroke="#D7DEEC" stroke-width="1.2" width="256" x="742" y="216"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="600" opacity="1" text-anchor="middle" x="870.0" y="239">질문</text>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.5" x1="870" x2="870" y1="254" y2="268"/>
+  <rect fill="#EDEAFB" height="36" opacity="1" rx="9" stroke="#5B49B8" stroke-width="1.2" width="256" x="742" y="270"/>
+  <text fill="#5B49B8" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="600" opacity="1" text-anchor="middle" x="870.0" y="293">LLM이 계획을 세운다</text>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.5" x1="870" x2="870" y1="308" y2="322"/>
+  <rect fill="#E7EAF0" height="36" opacity="1" rx="9" stroke="#D7DEEC" stroke-width="1.2" width="256" x="742" y="324"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="600" opacity="1" text-anchor="middle" x="870.0" y="347">도구 실행 → 관찰 → 재판단</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.8" font-weight="400" opacity="1" text-anchor="start" x="742" y="392">검색·계산·조회를 조합해</text>
+  <text fill="#8A94A6" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.8" font-weight="400" opacity="1" text-anchor="start" x="742" y="409">복합적인 요청을 처리한다.</text>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.6" x1="346" x2="374" y1="264" y2="264"/>
+  <line marker-end="url(#ah-muted)" opacity="1" stroke="#5A6472" stroke-linecap="round" stroke-width="1.6" x1="686" x2="714" y1="264" y2="264"/>
+</svg>

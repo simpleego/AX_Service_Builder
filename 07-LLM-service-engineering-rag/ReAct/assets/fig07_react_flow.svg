@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" height="772" viewBox="0 0 940 772" width="940">
+  <defs>
+    <marker id="ah-blue" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#2F6FEB"/>
+    </marker>
+    <marker id="ah-green" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0E8A63"/>
+    </marker>
+    <marker id="ah-amber" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#B26A00"/>
+    </marker>
+    <marker id="ah-purple" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5B49B8"/>
+    </marker>
+    <marker id="ah-ink" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#171A21"/>
+    </marker>
+    <marker id="ah-red" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#C0392B"/>
+    </marker>
+    <marker id="ah-teal" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0F7C86"/>
+    </marker>
+    <marker id="ah-muted" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5A6472"/>
+    </marker>
+    <filter height="160%" id="sh" width="150%" x="-20%" y="-20%">
+      <feDropShadow dx="0" dy="2" flood-color="#1B2540" flood-opacity="0.10" stdDeviation="3.2"/>
+    </filter>
+  </defs>
+  <rect fill="#FFFFFF" height="772" width="940"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="19" font-weight="700" opacity="1" text-anchor="start" x="40" y="42">ReAct 실행 루프: 의사코드를 그림으로</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="400" opacity="1" text-anchor="start" x="40" y="68">while 문 하나와 if 문 두 개가 전부다.</text>
+  <rect fill="#171A21" height="50" opacity="1" rx="10" stroke="#171A21" stroke-width="1.4" width="260" x="340" y="92"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="700" opacity="1" text-anchor="middle" x="470.0" y="123">시작: 질문 + 도구 목록</text>
+  <line marker-end="url(#ah-ink)" opacity="1" stroke="#171A21" stroke-linecap="round" stroke-width="1.6" x1="470" x2="470" y1="144" y2="164"/>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="54" opacity="1" rx="11" stroke="#2F6FEB" stroke-width="1.5" width="260" x="340" y="166"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="middle" x="470.0" y="197.536">프롬프트 구성 (system + 이력)</text>
+  <line marker-end="url(#ah-blue)" opacity="1" stroke="#2F6FEB" stroke-linecap="round" stroke-width="1.6" x1="470" x2="470" y1="222" y2="242"/>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="54" opacity="1" rx="11" stroke="#2F6FEB" stroke-width="1.5" width="260" x="340" y="244"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13.5" font-weight="700" opacity="1" text-anchor="middle" x="470.0" y="275.86">LLM 호출</text>
+  <line marker-end="url(#ah-blue)" opacity="1" stroke="#2F6FEB" stroke-linecap="round" stroke-width="1.6" x1="470" x2="470" y1="300" y2="320"/>
+  <path d="M 470 322 L 610 368 L 470 414 L 330 368 Z" fill="#EDEAFB" marker-end="url(#ah-purple)" opacity="1" stroke="#5B49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12" font-weight="700" opacity="1" text-anchor="middle" x="470" y="364">Final Answer</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11" font-weight="400" opacity="1" text-anchor="middle" x="470" y="382">가 포함됐나?</text>
+  <line marker-end="url(#ah-green)" opacity="1" stroke="#0E8A63" stroke-linecap="round" stroke-width="1.6" x1="612" x2="686" y1="368" y2="368"/>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="700" opacity="1" text-anchor="start" x="630" y="358">예</text>
+  <rect fill="#171A21" height="56" opacity="1" rx="10" stroke="#171A21" stroke-width="1.4" width="210" x="690" y="340"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.5" font-weight="700" opacity="1" text-anchor="middle" x="795.0" y="364">종료 · 답변 반환</text>
+  <text fill="#C9CFDC" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="400" opacity="1" text-anchor="middle" x="795.0" y="384">사용자에게 출력</text>
+  <line marker-end="url(#ah-amber)" opacity="1" stroke="#B26A00" stroke-linecap="round" stroke-width="1.6" x1="470" x2="470" y1="416" y2="448"/>
+  <text fill="#B26A00" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="700" opacity="1" text-anchor="start" x="480" y="434">아니오</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="54" opacity="1" rx="11" stroke="#B26A00" stroke-width="1.5" width="260" x="340" y="450"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.4" font-weight="700" opacity="1" text-anchor="middle" x="470.0" y="481.464">Action / Action Input 파싱</text>
+  <line marker-end="url(#ah-amber)" opacity="1" stroke="#B26A00" stroke-linecap="round" stroke-width="1.6" x1="470" x2="470" y1="506" y2="526"/>
+  <path d="M 470 528 L 610 574 L 470 620 L 330 574 Z" fill="#FDF2DE" marker-end="url(#ah-amber)" opacity="1" stroke="#B26A00" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12" font-weight="700" opacity="1" text-anchor="middle" x="470" y="570">도구 이름이</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11" font-weight="400" opacity="1" text-anchor="middle" x="470" y="588">등록되어 있나?</text>
+  <line marker-end="url(#ah-red)" opacity="1" stroke="#C0392B" stroke-linecap="round" stroke-width="1.6" x1="612" x2="686" y1="574" y2="574"/>
+  <text fill="#C0392B" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="700" opacity="1" text-anchor="start" x="630" y="564">아니오</text>
+  <rect fill="#FBEAE7" height="56" opacity="1" rx="10" stroke="#C0392B" stroke-width="1.4" width="210" x="690" y="546"/>
+  <text fill="#C0392B" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.8" font-weight="700" opacity="1" text-anchor="middle" x="795.0" y="570">오류를 Observation</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="400" opacity="1" text-anchor="middle" x="795.0" y="590">문자열로 반환</text>
+  <line marker-end="url(#ah-green)" opacity="1" stroke="#0E8A63" stroke-linecap="round" stroke-width="1.6" x1="470" x2="470" y1="622" y2="644"/>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="10.5" font-weight="700" opacity="1" text-anchor="start" x="480" y="640">예</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="54" opacity="1" rx="11" stroke="#0E8A63" stroke-width="1.5" width="260" x="340" y="646"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="12.6" font-weight="700" opacity="1" text-anchor="middle" x="470.0" y="677.536">도구 실행 → Observation</text>
+  <line marker-end="url(#ah-green)" opacity="1" stroke="#0E8A63" stroke-linecap="round" stroke-width="1.6" x1="470" x2="470" y1="702" y2="720"/>
+  <path d="M 470 720 L 110 720 L 110 193 L 336 193" fill="none" marker-end="url(#ah-purple)" opacity="1" stroke="#5B49B8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.0"/>
+  <text fill="#5B49B8" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11" font-weight="600" opacity="1" text-anchor="start" x="126" y="706">max_steps 까지 반복</text>
+  <path d="M 795 604 L 795 673 L 606 673" fill="none" marker-end="url(#ah-red)" opacity="1" stroke="#C0392B" stroke-dasharray="5 4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"/>
+</svg>

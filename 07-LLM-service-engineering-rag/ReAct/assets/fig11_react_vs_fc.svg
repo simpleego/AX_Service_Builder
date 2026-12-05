@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" height="626" viewBox="0 0 1060 626" width="1060">
+  <defs>
+    <marker id="ah-blue" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#2F6FEB"/>
+    </marker>
+    <marker id="ah-green" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0E8A63"/>
+    </marker>
+    <marker id="ah-amber" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#B26A00"/>
+    </marker>
+    <marker id="ah-purple" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5B49B8"/>
+    </marker>
+    <marker id="ah-ink" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#171A21"/>
+    </marker>
+    <marker id="ah-red" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#C0392B"/>
+    </marker>
+    <marker id="ah-teal" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#0F7C86"/>
+    </marker>
+    <marker id="ah-muted" markerHeight="7.5" markerWidth="7.5" orient="auto-start-reverse" refX="8.6" refY="5" viewBox="0 0 10 10">
+      <path d="M0,0.6 L10,5 L0,9.4 z" fill="#5A6472"/>
+    </marker>
+    <filter height="160%" id="sh" width="150%" x="-20%" y="-20%">
+      <feDropShadow dx="0" dy="2" flood-color="#1B2540" flood-opacity="0.10" stdDeviation="3.2"/>
+    </filter>
+  </defs>
+  <rect fill="#FFFFFF" height="626" width="1060"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="19" font-weight="700" opacity="1" text-anchor="start" x="40" y="42">ReAct vs 펑션 콜링: 같은 일, 다른 계약</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="13" font-weight="400" opacity="1" text-anchor="start" x="40" y="68">둘 다 "도구를 골라 호출"한다. 차이는 호출을 어떤 형식으로 주고받는가다.</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="300" opacity="1" rx="16" stroke="#5B49B8" stroke-width="1.5" width="480" x="40" y="90"/>
+  <rect fill="#5B49B8" height="5" opacity="1" rx="2.5" width="480" x="40" y="90"/>
+  <text fill="#5B49B8" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="15.5" font-weight="700" opacity="1" text-anchor="start" x="62" y="126">ReAct · 자유 텍스트</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="62" y="148">모델이 정해진 키워드로 사고와 행동을 함께 쓴다</text>
+  <rect fill="#201F2E" height="128" opacity="1" rx="10" width="444" x="58" y="164"/>
+  <text fill="#E6E3F7" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="74" y="180">Thought: 반품 규정을 먼저 찾자.</text>
+  <text fill="#E6E3F7" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="74" y="201">Action: search_docs</text>
+  <text fill="#E6E3F7" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="74" y="222">Action Input: 반품 규정</text>
+  <text fill="#E6E3F7" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="74" y="243">Observation: 반품은 7일 이내…</text>
+  <text fill="#E6E3F7" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="74" y="264">Thought: 이제 금액을 계산하자.</text>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="62" y="316">+ 모델을 가리지 않는다 · 사고 과정이 그대로 보인다</text>
+  <text fill="#C0392B" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="62" y="340">− 형식이 깨지면 파싱 실패, 재시도·후처리 필요</text>
+  <rect fill="#FFFFFF" filter="url(#sh)" height="300" opacity="1" rx="16" stroke="#2F6FEB" stroke-width="1.5" width="480" x="540" y="90"/>
+  <rect fill="#2F6FEB" height="5" opacity="1" rx="2.5" width="480" x="540" y="90"/>
+  <text fill="#2F6FEB" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="15.5" font-weight="700" opacity="1" text-anchor="start" x="562" y="126">Function Calling · JSON 스키마</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="562" y="148">모델이 스키마에 맞는 JSON 인자를 만들어 준다</text>
+  <rect fill="#0F1B33" height="128" opacity="1" rx="10" width="444" x="558" y="164"/>
+  <text fill="#D8E4FF" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="574" y="180">{ "name": "search_docs",</text>
+  <text fill="#D8E4FF" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="574" y="201">  "arguments": {</text>
+  <text fill="#D8E4FF" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="574" y="222">    "query": "반품 규정" } }</text>
+  <text fill="#D8E4FF" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="574" y="243">→ 결과를 role="tool" 로 반환</text>
+  <text fill="#D8E4FF" font-family="&apos;JetBrains Mono&apos;,&apos;D2Coding&apos;,&apos;Consolas&apos;,monospace" font-size="10.8" font-weight="400" opacity="1" text-anchor="start" x="574" y="264">→ 모델이 최종 답변 생성</text>
+  <text fill="#0E8A63" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="562" y="316">+ 인자 검증 · 병렬 호출 · 안정적인 파싱</text>
+  <text fill="#C0392B" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11" font-weight="400" opacity="1" text-anchor="start" x="562" y="340">− 모델 지원 필요, 내부 추론은 보이지 않는다</text>
+  <rect fill="#171A21" height="34" opacity="1" rx="8" stroke="#171A21" stroke-width="1.4" width="980" x="40" y="414"/>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="700" opacity="1" text-anchor="start" x="60" y="436">구분</text>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="700" opacity="1" text-anchor="start" x="300" y="436">ReAct</text>
+  <text fill="#FFFFFF" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="700" opacity="1" text-anchor="start" x="660" y="436">Function Calling</text>
+  <rect fill="#FFFFFF" height="38" opacity="1" rx="0" stroke="#D7DEEC" stroke-width="1" width="980" x="40" y="452"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="600" opacity="1" text-anchor="start" x="60" y="476">호출 형식</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="300" y="476">자유 텍스트 · 정규식 파싱</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="660" y="476">JSON 스키마 · 구조화</text>
+  <rect fill="#F7F9FD" height="38" opacity="1" rx="0" stroke="#D7DEEC" stroke-width="1" width="980" x="40" y="490"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="600" opacity="1" text-anchor="start" x="60" y="514">실패 양상</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="300" y="514">형식 이탈 → 파싱 실패</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="660" y="514">타입 오류 → 검증 실패</text>
+  <rect fill="#FFFFFF" height="38" opacity="1" rx="0" stroke="#D7DEEC" stroke-width="1" width="980" x="40" y="528"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="600" opacity="1" text-anchor="start" x="60" y="552">다중 호출</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="300" y="552">한 번에 하나 (순차)</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="660" y="552">여러 개 동시 (병렬)</text>
+  <rect fill="#F7F9FD" height="38" opacity="1" rx="0" stroke="#D7DEEC" stroke-width="1" width="980" x="40" y="566"/>
+  <text fill="#171A21" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="600" opacity="1" text-anchor="start" x="60" y="590">추론 가시성</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="300" y="590">Thought가 그대로 노출</text>
+  <text fill="#5A6472" font-family="&apos;Noto Sans KR&apos;,&apos;Apple SD Gothic Neo&apos;,&apos;Malgun Gothic&apos;,sans-serif" font-size="11.4" font-weight="400" opacity="1" text-anchor="start" x="660" y="590">내부 추론은 감춰짐</text>
+  <rect fill="none" height="186" opacity="1" rx="8" stroke="#D7DEEC" stroke-width="1.2" width="980" x="40" y="414"/>
+</svg>
