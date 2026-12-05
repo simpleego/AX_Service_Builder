@@ -18,7 +18,7 @@
   <tbody>
     <tr>
       <td><b>상용 / 프론티어 API</b></td>
-      <td><b>LLM APIs</b> </td> <br>(OpenAI, Anthropic, Gemini, DeepSeek)</td>
+      <td><b>LLM APIs</b> </td> (OpenAI, Anthropic, Gemini, DeepSeek)</td>
       <td>클라우드 기반 고성능 추론 및 멀티모달 파운데이션 모델 API</td>
     </tr>
     <tr>
