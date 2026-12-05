@@ -40,7 +40,7 @@
       <td>로컬 PC 및 엣지 환경에서 양자화 모델을 간편하게 실행하는 도구</td>
     </tr>
     <tr>
-      <td rowspan="2"><b>AI 게이트웨이 / 라우팅</b></td>
+      <td rowspan="2"><b>AI 게이트웨이 / 라우팅 </b></td>
       <td><b>LiteLLM</b></td>
       <td>100개 이상의 LLM API를 OpenAI 포맷으로 통합하는 프록시 게이트웨이</td>
     </tr>
