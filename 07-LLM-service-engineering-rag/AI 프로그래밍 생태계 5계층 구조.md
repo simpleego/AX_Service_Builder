@@ -57,7 +57,7 @@
 
 에이전트 조립, 멀티에이전트 오케스트레이션, 도구 및 에이전트 간 연결 표준을 다루는 계층입니다.
 
-<table>
+<table style="width: 100%; table-layout: fixed;">
   <thead>
     <tr>
       <th>세부 분류</th>
