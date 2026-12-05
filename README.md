@@ -17,9 +17,11 @@ AX(AI Transformation) 서비스 풀스택 빌더 과정의 학습 자료 및 소
 ### 3. 프론트엔드 및 AI 연동
 * 🎨 **[05-ax-ui-frontend-integration](05-ax-ui-frontend-integration)** - AX UI/UX 프론트엔드 통합, 명세서 설계 및 TDD
 * 🤖 **[06-ai-native-methodology](06-ai-native-methodology)** - AI-Native 개발 방법론
-* 🧠 **[07-llm-service-engineering-rag](07-llm-service-engineering-rag)** - LLM 서비스 엔지니어링 및 RAG 구축
+* 🧠 **[07-llm-service-engineering-rag](07-LLM-service-engineering-rag)** - LLM 서비스 엔지니어링 및 RAG 구축
+  * 🔄 **[ReAct와 펑션 콜링 에이전트](07-LLM-service-engineering-rag/ReAct/01.%20ReAct.md)** - Thought-Action-Observation 루프와 구조화된 도구 호출 실습
 
 ---
+
 ### 4. 풀스택과정 복습용 웹용 자판기 참고 사이트
 - [FullStack복습](https://github.com/simpleego/VMFullStack)
 - [자가학습용_miniShop](https://github.com/simpleego/miniShop_ver1.0)
