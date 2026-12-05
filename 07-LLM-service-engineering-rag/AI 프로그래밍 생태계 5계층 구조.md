@@ -7,7 +7,7 @@
 
 모델 액세스, 추론, 라우팅 및 양자화를 담당하는 최하위 인프라 계층입니다.
 
-<table>
+<table style="width: 100%; table-layout: fixed;">
   <thead>
     <tr>
       <th>세부 분류</th>
