@@ -22,21 +22,7 @@ flowchart TB
     SG1 --> SG2
 ```
 
-```mermaid
-flowchart LR
-    subgraph SG1 ["Step1"]
-        direction TD
-        A[Python 함수] --> B[StateGraph] --> C[Tool과 LLM] --> D[체크포인트]
-    end
 
-    subgraph SG2 ["Step2"]
-        direction TD
-        E[사람 개입] --> F[멀티 에이전트]
-    end
-
-    %% 노드(D, E)가 아닌 subgraph 블록(SG1, SG2) 단위로 연결해야 내부 가로(LR) 정렬이 유지됨
-    SG1 --> SG2
-```
 
 ## 4.1 랭그래프란?
 
