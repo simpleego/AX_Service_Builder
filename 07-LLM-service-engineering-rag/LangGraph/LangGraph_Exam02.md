@@ -7,7 +7,6 @@
 - 경제 데이터 차트와 Markdown 보고서
 
 ```mermaid
-flowchart LR
 flowchart TD
     S([사용자 요청]) --> A
 
