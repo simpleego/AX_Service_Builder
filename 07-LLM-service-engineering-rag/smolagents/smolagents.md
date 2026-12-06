@@ -88,7 +88,7 @@ flowchart TB
     C --> C1["LlamaIndex Workflows<br/>쿼리 엔진 중심"]
     D --> D1["smolagents<br/>CodeAgent = 코드 액션"]
 
-    style D1 fill:#DBE9FF,stroke:#3B6FD4,stroke-width:2px
+    style D1 fill:#ffa500,stroke:#3B6FD4,stroke-width:2px
 ```
 
 네 개는 대체재가 아니라 **다른 추상화**입니다. 실무에서는 조합합니다(10장).
