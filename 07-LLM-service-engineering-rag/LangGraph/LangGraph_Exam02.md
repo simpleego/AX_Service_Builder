@@ -18,8 +18,8 @@ flowchart TB
         E[사람 개입] --> F[멀티 에이전트]
     end
 
-    %% 첫 번째 줄 끝(D)에서 두 번째 줄 앞(E)으로 연결
-    D --> E
+    %% 노드(D, E)가 아닌 subgraph 블록(SG1, SG2) 단위로 연결해야 내부 가로(LR) 정렬이 유지됨
+    SG1 --> SG2
 ```
 
 ```mermaid
