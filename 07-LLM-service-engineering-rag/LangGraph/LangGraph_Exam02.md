@@ -7,18 +7,18 @@
 - 경제 데이터 차트와 Markdown 보고서
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph SG1 ["Step1"]
-        direction TB
+        direction LR
         A[Python 함수] --> B[StateGraph] --> C[Tool과 LLM] --> D[체크포인트]
     end
 
     subgraph SG2 ["Step2"]
-        direction TB
+        direction LR
         E[사람 개입] --> F[멀티 에이전트]
     end
 
-    %% 왼쪽(Step1)에서 오른쪽(Step2)으로 이어지는 연결선
+    %% 첫 번째 줄 끝(D)에서 두 번째 줄 앞(E)으로 연결
     D --> E
 ```
 
