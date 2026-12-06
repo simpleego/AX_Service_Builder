@@ -10,15 +10,15 @@
 flowchart TB
     subgraph SG1 ["Step1"]
         direction LR
-        A[Python 함수] --> B[StateGraph] --> C[Tool과 LLM] --> D[체크포인트]
+        A[Python 함수] --> B[StateGraph] --> C[Tool과 LLM] 
     end
 
     subgraph SG2 ["Step2"]
         direction LR
-        E[사람 개입] --> F[멀티 에이전트]
+        D[체크포인트] --> E[사람 개입] --> F[멀티 에이전트]
     end
 
-    %% 노드(D, E)가 아닌 subgraph 블록(SG1, SG2) 단위로 연결해야 내부 가로(LR) 정렬이 유지됨
+    %% 
     SG1 --> SG2
 ```
 
