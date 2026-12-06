@@ -14,6 +14,9 @@ flowchart TD
     subgraph SG2 [Step2]
         E[사람 개입] --> F[멀티 에이전트]
     end
+
+%% 왼쪽(Step1)에서 오른쪽(Step2)으로 이어지는 연결선
+    D --> E
 ```
 
 ## 4.1 랭그래프란?
