@@ -8,7 +8,32 @@
 
 ```mermaid
 flowchart LR
- A[Python 함수] --> B[StateGraph] --> C[Tool과 LLM] --> D[체크포인트] --> E[사람 개입] --> F[멀티 에이전트]
+flowchart TD
+    S([사용자 요청]) --> A
+
+    subgraph SG1 ["요청 처리 및 검색"]
+        direction TB
+        A[요청 분류] --> B{검색 필요?}
+        B -->|예| C[외부 검색]
+    end
+
+    subgraph SG2 ["답변 생성 및 검토"]
+        direction TB
+        D[답변 생성] --> E{검토 통과?}
+        E -->|아니오| D
+    end
+
+    %% SG1과 SG2를 체크포인트(CP)로 연결하여 두 박스를 물리적으로 분리
+    C --> CP(( ))
+    B -->|아니오| CP
+    CP --> D
+
+    E -->|예| F([종료])
+
+    %% 스타일 지정 (박스 테두리/배경 및 체크포인트 시각화)
+    style SG1 fill:#f8fafc,stroke:#64748b,stroke-width:2px
+    style SG2 fill:#f8fafc,stroke:#64748b,stroke-width:2px
+    style CP fill:#475569,stroke:#334155,stroke-width:2px,width:14px,height:14px
 ```
 
 ## 4.1 랭그래프란?
