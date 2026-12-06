@@ -134,7 +134,7 @@ flowchart LR
         C1["생각"] --> C2["코드 블록 1개<br/>= 도구 N회 + 변수 + 제어문"] --> C3["관찰"] --> C4["생각"]
     end
 
-    style C2 fill:#DBE9FF,stroke:#3B6FD4
+    style C2 fill:#ffa500,stroke:#3B6FD4
 ```
 
 한 스텝에서 **여러 도구 호출 + 중간 계산 + 분기/반복**을 한 번에 처리합니다.
@@ -543,7 +543,7 @@ flowchart TB
     C["적정"] --> C1["get_user(key)<br/>update_user(key, fields)"]
     C1 --> C2["의도가 분명<br/>한 스텝 = 한 결정"]
 
-    style C1 fill:#DBE9FF,stroke:#3B6FD4
+    style C1 fill:#ffa500,stroke:#3B6FD4
 ```
 
 실무 기준: **"이 도구 호출 하나가 사용자에게 의미 있는 사건인가?"** 로 판단합니다.
@@ -1134,7 +1134,7 @@ flowchart LR
     B --> C["리랭커<br/>(cross-encoder)"]
     C --> D["에이전트 재검색<br/>(L2)"]
     D --> E["여전히 실패 → 사람"]
-    style D fill:#DBE9FF,stroke:#3B6FD4
+    style D fill:#ffa500,stroke:#3B6FD4
 ```
 
 에이전트는 **마지막 수단이 아니라 네 번째 수단**입니다. 검색기가 0.6이면 에이전트를 붙여도 0.65입니다.
