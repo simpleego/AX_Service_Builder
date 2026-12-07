@@ -1,0 +1,9 @@
+mcp>=2.0
+llama-index-core
+llama-index-llms-openai
+llama-index-embeddings-openai
+llama-index-tools-mcp
+llama-index-readers-file
+pypdf
+python-dotenv
+requests
