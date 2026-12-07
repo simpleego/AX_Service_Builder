@@ -13,6 +13,8 @@ LLM API를 서비스에 통합하고, 문서 기반 RAG와 도구 호출을 활�
 
 ## 학습 자료
 
+- [AI_에이전트_개발](https://github.com/ai-agent-kr/agent-tutorial)
+
 | 자료 | 주요 내용 |
 |---|---|
 | [LLM 서비스 엔지니어링 & RAG 파이프라인](0_LLM-service-engineering-rag.md) | LLM API와 토큰 최적화, RAG 구조와 청킹, 벡터 DB, 검색 평가, Function Calling, 스트리밍, 강의 계획 및 프로젝트 안내 |
