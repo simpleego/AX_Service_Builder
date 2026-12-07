@@ -1,0 +1,344 @@
+{
+  "id": "f682fb9350cb8085",
+  "name": "03 Inquiry Classifier",
+  "nodes": [
+    {
+      "id": "f84ac0d8-d33f-5ba2-af1a-fc70b5c14266",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "inquiry",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "76ceb254-78a7-56f6-90d5-32dfe5434d40"
+    },
+    {
+      "id": "43254af0-cc69-5bfc-ba11-de55e7c9d371",
+      "name": "Classify",
+      "type": "@n8n/n8n-nodes-langchain.textClassifier",
+      "typeVersion": 1.1,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "inputText": "={{ $json.body.message }}",
+        "categories": {
+          "categories": [
+            {
+              "category": "enroll",
+              "description": "수강 신청, 강의 내용, 일정, 수강료 문의"
+            },
+            {
+              "category": "refund",
+              "description": "환불, 취소, 결제 문제"
+            },
+            {
+              "category": "tech",
+              "description": "실습 환경, 설치 오류, 코드 문제"
+            }
+          ]
+        },
+        "options": {
+          "fallback": "other"
+        }
+      }
+    },
+    {
+      "id": "38b3573c-4d1a-5de9-b0a6-bb4d285be027",
+      "name": "OpenAI Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        180,
+        240
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4o-mini"
+        },
+        "options": {
+          "temperature": 0
+        }
+      },
+      "credentials": {
+        "openAiApi": {
+          "id": "openaiColabCred1",
+          "name": "OpenAI (Colab)"
+        }
+      }
+    },
+    {
+      "id": "d695e222-bee8-58d9-b35c-c9d9591435cf",
+      "name": "To enroll",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        560,
+        -270
+      ],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "r0a",
+              "name": "category",
+              "type": "string",
+              "value": "enroll"
+            },
+            {
+              "id": "r0b",
+              "name": "assigned_team",
+              "type": "string",
+              "value": "수강 상담팀"
+            },
+            {
+              "id": "r0c",
+              "name": "message",
+              "type": "string",
+              "value": "={{ $('Webhook').item.json.body.message }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "025a8e44-e8c8-57ac-8dba-3014d3e26c38",
+      "name": "To refund",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        560,
+        -90
+      ],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "r1a",
+              "name": "category",
+              "type": "string",
+              "value": "refund"
+            },
+            {
+              "id": "r1b",
+              "name": "assigned_team",
+              "type": "string",
+              "value": "행정팀"
+            },
+            {
+              "id": "r1c",
+              "name": "message",
+              "type": "string",
+              "value": "={{ $('Webhook').item.json.body.message }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "9170fed2-2f1b-51d7-9073-d75ba3ef86e3",
+      "name": "To tech",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        560,
+        90
+      ],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "r2a",
+              "name": "category",
+              "type": "string",
+              "value": "tech"
+            },
+            {
+              "id": "r2b",
+              "name": "assigned_team",
+              "type": "string",
+              "value": "기술 지원팀"
+            },
+            {
+              "id": "r2c",
+              "name": "message",
+              "type": "string",
+              "value": "={{ $('Webhook').item.json.body.message }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "48bcb392-c8a3-5c32-bc40-bf0e18f31e81",
+      "name": "To other",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        560,
+        270
+      ],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "r3a",
+              "name": "category",
+              "type": "string",
+              "value": "other"
+            },
+            {
+              "id": "r3b",
+              "name": "assigned_team",
+              "type": "string",
+              "value": "일반 문의"
+            },
+            {
+              "id": "r3c",
+              "name": "message",
+              "type": "string",
+              "value": "={{ $('Webhook').item.json.body.message }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "04022321-4bfe-5b78-bcc6-579540c68b2b",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        840,
+        0
+      ],
+      "parameters": {
+        "respondWith": "firstIncomingItem",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Classify": {
+      "main": [
+        [
+          {
+            "node": "To enroll",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "To refund",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "To tech",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "To other",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "To enroll": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "To refund": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "To tech": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "To other": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Classify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Classify",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

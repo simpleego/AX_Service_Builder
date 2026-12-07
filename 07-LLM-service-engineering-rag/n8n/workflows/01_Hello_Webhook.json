@@ -1,0 +1,102 @@
+{
+  "id": "97478e6599afda02",
+  "name": "01 Hello Webhook",
+  "nodes": [
+    {
+      "id": "412f9f75-4135-5059-a1ce-0e31b842c706",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "hello",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "8295d86e-8c71-5fb6-9036-087858c55c7d"
+    },
+    {
+      "id": "055c04e7-bbc6-5344-b6f9-a866f3a6847b",
+      "name": "Make Greeting",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a1",
+              "name": "greeting",
+              "type": "string",
+              "value": "={{ '안녕하세요, ' + $json.body.name + '님! n8n에 오신 것을 환영합니다.' }}"
+            },
+            {
+              "id": "a2",
+              "name": "name_length",
+              "type": "number",
+              "value": "={{ $json.body.name.length }}"
+            },
+            {
+              "id": "a3",
+              "name": "received_at",
+              "type": "string",
+              "value": "={{ $now.toFormat('yyyy-MM-dd HH:mm:ss') }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "30a988ae-4ac8-5cf2-93c9-2230a7b0d069",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        560,
+        0
+      ],
+      "parameters": {
+        "respondWith": "firstIncomingItem",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Make Greeting",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Make Greeting": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

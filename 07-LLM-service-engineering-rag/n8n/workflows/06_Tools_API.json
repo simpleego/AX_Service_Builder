@@ -1,0 +1,81 @@
+{
+  "id": "b1e485211f82009a",
+  "name": "06 Tools API",
+  "nodes": [
+    {
+      "id": "cba78009-c95a-57ca-b594-96372950970f",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "tools/enroll",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "cde32c62-d242-5b70-b69f-fe1f5d900eea"
+    },
+    {
+      "id": "6fd4495e-55b8-5577-88ba-c0c7bb805a4f",
+      "name": "Register",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// 실제 서비스라면 여기서 DB 저장, 메일 발송, 슬랙 알림 등을 수행\nconst b = $input.first().json.body;\nconst ticket = 'T' + Date.now().toString().slice(-6);\nreturn [{ json: { ok: true, ticket, student: b.student, course: b.course,\n  next_steps: ['안내 문자 발송', '수강료 결제 링크 전송'] } }];"
+      }
+    },
+    {
+      "id": "666087e0-0b87-5d54-bdce-a442b6c16f30",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        560,
+        0
+      ],
+      "parameters": {
+        "respondWith": "firstIncomingItem",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Register",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Register": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

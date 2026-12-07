@@ -1,0 +1,182 @@
+{
+  "id": "336cbb007a270662",
+  "name": "02 Items Pipeline",
+  "nodes": [
+    {
+      "id": "512cd445-34a6-56c5-96d2-586628bb89e9",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "students",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "cffa97f9-2335-5381-b52a-9f32d07e4b3e"
+    },
+    {
+      "id": "8bfd13e1-2a91-5b64-8869-7fcdb133395d",
+      "name": "Split Students",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "fieldToSplitOut": "body.students",
+        "options": {}
+      }
+    },
+    {
+      "id": "1114b94e-b72a-51c6-83a2-4640543c8dba",
+      "name": "Score >= 80",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        560,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.score }}",
+              "rightValue": 80,
+              "operator": {
+                "type": "number",
+                "operation": "gte"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "2fb006b2-94dd-5121-bed3-289289e43a39",
+      "name": "Sort by Score",
+      "type": "n8n-nodes-base.sort",
+      "typeVersion": 1,
+      "position": [
+        840,
+        0
+      ],
+      "parameters": {
+        "sortFieldsUi": {
+          "sortField": [
+            {
+              "fieldName": "score",
+              "order": "descending"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "0b2160ae-bfd6-5aa7-9070-8f99663b431a",
+      "name": "Rank (Code)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1120,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// $input.all() : 이 노드에 들어온 모든 item\nconst all = $input.all();\nconst avg = all.reduce((s, it) => s + it.json.score, 0) / (all.length || 1);\nreturn all.map((it, i) => ({\n  json: { rank: i + 1, ...it.json, diff_from_avg: Math.round((it.json.score - avg) * 10) / 10 }\n}));"
+      }
+    },
+    {
+      "id": "308220b0-fd4a-56a0-a98e-f735a3bbab22",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        1400,
+        0
+      ],
+      "parameters": {
+        "respondWith": "allIncomingItems",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Split Students",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Split Students": {
+      "main": [
+        [
+          {
+            "node": "Score >= 80",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Score >= 80": {
+      "main": [
+        [
+          {
+            "node": "Sort by Score",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sort by Score": {
+      "main": [
+        [
+          {
+            "node": "Rank (Code)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rank (Code)": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

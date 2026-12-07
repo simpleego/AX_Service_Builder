@@ -1,0 +1,60 @@
+{
+  "id": "54df4b2acbfde092",
+  "name": "04 Sub - Course Schedule",
+  "nodes": [
+    {
+      "id": "6eb6121f-33f0-5ad9-af1e-be94ceb48d89",
+      "name": "When Called",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "inputSource": "workflowInputs",
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "course_name",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "612d36a9-69ad-5020-8d01-ee14a270b1b4",
+      "name": "Lookup Schedule",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const SCHEDULE = {\n  '파이썬 기초': '월·수 19:00~22:00, 다음 개강 1월 5일',\n  'FastAPI 웹개발': '화·목 19:00~22:00, 다음 개강 1월 13일',\n  'AI 에이전트': '토 10:00~17:00, 다음 개강 1월 10일',\n};\nconst name = ($input.first().json.course_name || '').trim();\nreturn [{ json: { course_name: name, schedule: SCHEDULE[name] ?? `'${name}' 일정 없음. 개설 강의: ${Object.keys(SCHEDULE).join(', ')}` } }];"
+      }
+    }
+  ],
+  "connections": {
+    "When Called": {
+      "main": [
+        [
+          {
+            "node": "Lookup Schedule",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

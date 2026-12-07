@@ -1,0 +1,215 @@
+{
+  "id": "d2e531610c0ada06",
+  "name": "06 A2A Agent",
+  "nodes": [
+    {
+      "id": "ecbb5968-d349-53da-b4d7-73a4bea06508",
+      "name": "Agent Card",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        -200
+      ],
+      "parameters": {
+        "httpMethod": "GET",
+        "path": "a2a/agent-card",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "10ed940a-5e69-5c8b-a22a-32c61f87e7cd"
+    },
+    {
+      "id": "73d5b547-5fc8-509f-96e5-d1d23a34108a",
+      "name": "Card JSON",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        280,
+        -200
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{\"name\": \"Academy Counselor (n8n)\", \"description\": \"광주 IT 학원 수강 상담 에이전트 (n8n 워크플로우로 구현)\", \"url\": \"http://localhost:5678/webhook/a2a\", \"version\": \"1.0.0\", \"protocolVersion\": \"0.3.0\", \"capabilities\": {\"streaming\": false}, \"defaultInputModes\": [\"text/plain\"], \"defaultOutputModes\": [\"text/plain\"], \"skills\": [{\"id\": \"course-counsel\", \"name\": \"수강 상담\", \"description\": \"강의 추천과 수강 안내\", \"tags\": [\"education\"]}]}",
+        "options": {}
+      }
+    },
+    {
+      "id": "12776faf-9ba6-51ca-9147-90ac8ae31ab5",
+      "name": "JSON-RPC",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        100
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "a2a",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "767d4862-f4bf-5529-817c-01be79e9cf98"
+    },
+    {
+      "id": "0879ee91-ab96-585c-ab21-2bcd32d44e05",
+      "name": "Parse Message",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        280,
+        100
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// A2A message/send 요청에서 텍스트 꺼내기\nconst rpc = $input.first().json.body;\nconst parts = rpc?.params?.message?.parts || [];\nconst text = parts.filter(p => p.kind === 'text').map(p => p.text).join('\\n');\nreturn [{ json: { rpc_id: rpc.id, method: rpc.method, text } }];"
+      }
+    },
+    {
+      "id": "b98ae49c-5178-5bb5-ac90-e5910239761f",
+      "name": "AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        560,
+        100
+      ],
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $json.text }}",
+        "options": {
+          "systemMessage": "너는 광주 IT 학원 수강 상담 에이전트다. 강의는 파이썬 기초(4주), FastAPI 웹개발(6주), AI 에이전트(8주)가 있다. 짧고 정확하게 답한다."
+        }
+      }
+    },
+    {
+      "id": "581d4cf0-b852-5c3d-b1f4-296820167a74",
+      "name": "OpenAI Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        560,
+        340
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4o-mini"
+        },
+        "options": {
+          "temperature": 0.2
+        }
+      },
+      "credentials": {
+        "openAiApi": {
+          "id": "openaiColabCred1",
+          "name": "OpenAI (Colab)"
+        }
+      }
+    },
+    {
+      "id": "2d968fcd-5487-5309-8463-df4e9d52d01d",
+      "name": "Build Response",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        840,
+        100
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// A2A JSON-RPC 응답 형식으로 감싸기\nconst id = $('Parse Message').first().json.rpc_id;\nconst answer = $input.first().json.output;\nreturn [{ json: { jsonrpc: '2.0', id, result: {\n  kind: 'message', role: 'agent', messageId: $execution.id,\n  parts: [{ kind: 'text', text: answer }] } } }];"
+      }
+    },
+    {
+      "id": "e63c60fd-56f4-52ee-b78c-4c9a1d3a97ef",
+      "name": "Respond RPC",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        1120,
+        100
+      ],
+      "parameters": {
+        "respondWith": "firstIncomingItem",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Agent Card": {
+      "main": [
+        [
+          {
+            "node": "Card JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "JSON-RPC": {
+      "main": [
+        [
+          {
+            "node": "Parse Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Message": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Build Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Response": {
+      "main": [
+        [
+          {
+            "node": "Respond RPC",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

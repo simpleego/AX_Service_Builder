@@ -1,0 +1,144 @@
+{
+  "id": "477a718b901f4681",
+  "name": "03 Info Extractor",
+  "nodes": [
+    {
+      "id": "08ec8611-0687-5b19-9311-75ca1b1720b9",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "extract",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "8ddfda3b-1685-5734-a02a-bedfc676de3f"
+    },
+    {
+      "id": "ebcc5cca-9171-5db2-81ce-fe2c4ce0a4a1",
+      "name": "Extract",
+      "type": "@n8n/n8n-nodes-langchain.informationExtractor",
+      "typeVersion": 1.2,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "text": "={{ $json.body.text }}",
+        "schemaType": "fromAttributes",
+        "attributes": {
+          "attributes": [
+            {
+              "name": "name",
+              "type": "string",
+              "description": "신청자 이름",
+              "required": true
+            },
+            {
+              "name": "phone",
+              "type": "string",
+              "description": "연락처 (없으면 빈 문자열)"
+            },
+            {
+              "name": "course",
+              "type": "string",
+              "description": "관심 강의명"
+            },
+            {
+              "name": "preferred_time",
+              "type": "string",
+              "description": "희망 수강 시간대 (예: 평일 저녁)"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "95f48729-eb28-5c71-8ec4-978e3616c4ea",
+      "name": "OpenAI Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        180,
+        240
+      ],
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4o-mini"
+        },
+        "options": {
+          "temperature": 0
+        }
+      },
+      "credentials": {
+        "openAiApi": {
+          "id": "openaiColabCred1",
+          "name": "OpenAI (Colab)"
+        }
+      }
+    },
+    {
+      "id": "b9d6fc34-0828-5741-b234-906d819eed65",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        560,
+        0
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json.output }}",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Extract",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Extract",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

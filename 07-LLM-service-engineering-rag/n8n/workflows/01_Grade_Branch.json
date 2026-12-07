@@ -1,0 +1,188 @@
+{
+  "id": "7a720fa9ec965e05",
+  "name": "01 Grade Branch",
+  "nodes": [
+    {
+      "id": "8b9b6730-290f-5f1c-98b3-169fcf7833b4",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "grade",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "webhookId": "42ca38c1-9840-5133-8df4-504f17930ab6"
+    },
+    {
+      "id": "4184559c-166f-57ed-b5cf-d4a1dcdd5606",
+      "name": "Score >= 60?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        280,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.body.score }}",
+              "rightValue": 60,
+              "operator": {
+                "type": "number",
+                "operation": "gte"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "b877d529-c5de-51e0-93e4-2131316a799b",
+      "name": "Pass",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        560,
+        -120
+      ],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "p1",
+              "name": "result",
+              "type": "string",
+              "value": "합격"
+            },
+            {
+              "id": "p2",
+              "name": "message",
+              "type": "string",
+              "value": "={{ $('Webhook').item.json.body.name + '님, 축하합니다!' }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "2ccde1a9-a1c7-5826-b23b-461533706e1d",
+      "name": "Fail",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        560,
+        120
+      ],
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            {
+              "id": "f1",
+              "name": "result",
+              "type": "string",
+              "value": "불합격"
+            },
+            {
+              "id": "f2",
+              "name": "message",
+              "type": "string",
+              "value": "={{ $('Webhook').item.json.body.name + '님, 다음에 다시 도전해요.' }}"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "55047a3d-2ee2-55d1-8ab3-3fd087b7658d",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        840,
+        0
+      ],
+      "parameters": {
+        "respondWith": "firstIncomingItem",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Score >= 60?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Score >= 60?": {
+      "main": [
+        [
+          {
+            "node": "Pass",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Fail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pass": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fail": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
