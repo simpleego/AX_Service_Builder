@@ -3,7 +3,7 @@
 <table>
   <thead>
     <tr>
-      <th>&emsp; 순 &emsp;위&emsp; </th>
+      <th>&emsp;순&emsp;위&emsp; </th>
       <th>프레임워크</th>
       <th>개발 주체 (창시자)</th>
       <th>국가 (본사 기준)</th>
