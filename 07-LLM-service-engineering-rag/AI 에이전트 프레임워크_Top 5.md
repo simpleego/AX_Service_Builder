@@ -2,37 +2,11 @@
 
 | 순위 | 프레임워크 | 개발 주체 (창시자) | 국가 (본사 기준) | 주력 언어 / 라이선스 | 핵심 포지션 및 추천 대상 |
 | --- | --- | --- | --- | --- | --- |
-| **Top 1** | **LangGraph** | LangChain Inc.<br>
-
-<br>*(Harrison Chase 등)* | 미국<br>
-
-<br>*(샌프란시스코)* | Python / JS<br>
-
-<br>*(MIT)* | **실무·엔터프라이즈 표준 1위.** 상태 그래프 기반 정밀 제어 및 복구. 대규모 상용 서비스 추천 |
-| **Top 2** | **CrewAI** | CrewAI Inc.<br>
-
-<br>*(João Moura)* | 미국<br>
-
-<br>*(실리콘밸리 / 창시자: 브라질 출신)* | Python<br>
-
-<br>*(MIT)* | **대중성·입문 편의성 1위.** 역할(Role) 기반 멀티 에이전트 협업. 빠른 MVP 및 교육용 추천 |
-| **Top 3** | **Pydantic AI** | Pydantic<br>
-
-<br>*(Samuel Colvin)* | 영국 / 미국<br>
-
-<br>*(창시자 영국 기반, 원격 중심 팀)* | Python<br>
-
-<br>*(MIT)* | **타입 안정성·실용성 1위.** 구조화된 출력 검증 및 FastAPI 등 Python 백엔드 통합에 최적 |
-| **Top 4** | **OpenAI Agents SDK** | OpenAI | 미국<br>
-
-<br>*(샌프란시스코)* | Python / JS<br>
-
-<br>*(MIT)* | **경량 모델 네이티브 1위.** 최소 코드로 에이전트 핸드오프(Handoff) 및 가드레일 구현 시 추천 |
-| **Top 5** | **Mastra** *(또는 Vercel AI SDK)* | Mastra *(Sam Bhagwat)* / Vercel | 미국<br>
-
-<br>*(샌프란시스코)* | TypeScript<br>
-
-<br>*(Apache 2.0 / MIT)* | **웹 풀스택 1위.** Next.js, React, Node.js 등 JS/TS 환경에서 에이전트 구축 시 추천 |
+| **Top 1** | **LangGraph** | LangChain Inc.<br>*(Harrison Chase 등)* | 미국<br>*(샌프란시스코)* | Python / JS<br>*(MIT)* | **실무·엔터프라이즈 표준 1위.** 상태 그래프 기반 정밀 제어 및 복구. 대규모 상용 서비스 추천 |
+| **Top 2** | **CrewAI** | CrewAI Inc.<br>*(João Moura)* | 미국<br>*(실리콘밸리 / 창시자: 브라질 출신)* | Python<br>*(MIT)* | **대중성·입문 편의성 1위.** 역할(Role) 기반 멀티 에이전트 협업. 빠른 MVP 및 교육용 추천 |
+| **Top 3** | **Pydantic AI** | Pydantic<br>*(Samuel Colvin)* | 영국 / 미국<br>*(창시자 영국 기반, 원격 중심 팀)* | Python<br>*(MIT)* | **타입 안정성·실용성 1위.** 구조화된 출력 검증 및 FastAPI 등 Python 백엔드 통합에 최적 |
+| **Top 4** | **OpenAI Agents SDK** | OpenAI | 미국<br>*(샌프란시스코)* | Python / JS<br>*(MIT)* | **경량 모델 네이티브 1위.** 최소 코드로 에이전트 핸드오프(Handoff) 및 가드레일 구현 시 추천 |
+| **Top 5** | **Mastra** *(또는 Vercel AI SDK)* | Mastra *(Sam Bhagwat)* / Vercel | 미국<br>*(샌프란시스코)* | TypeScript<br>*(Apache 2.0 / MIT)* | **웹 풀스택 1위.** Next.js, React, Node.js 등 JS/TS 환경에서 에이전트 구축 시 추천 |
 
 ---
 
