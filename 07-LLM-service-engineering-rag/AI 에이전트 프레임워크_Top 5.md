@@ -8,6 +8,61 @@
 | **Top 4** | **OpenAI Agents SDK** | OpenAI | 미국<br>*(샌프란시스코)* | Python / JS<br>*(MIT)* | **경량 모델 네이티브 1위.** 최소 코드로 에이전트 핸드오프(Handoff) 및 가드레일 구현 시 추천 |
 | **Top 5** | **Mastra** *(또는 Vercel AI SDK)* | Mastra *(Sam Bhagwat)* / Vercel | 미국<br>*(샌프란시스코)* | TypeScript<br>*(Apache 2.0 / MIT)* | **웹 풀스택 1위.** Next.js, React, Node.js 등 JS/TS 환경에서 에이전트 구축 시 추천 |
 
+<table>
+  <thead>
+    <tr>
+      <th>순위</th>
+      <th>프레임워크</th>
+      <th>개발 주체 (창시자)</th>
+      <th>국가 (본사 기준)</th>
+      <th>주력 언어 / 라이선스</th>
+      <th>핵심 포지션 및 추천 대상</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Top 1</strong></td>
+      <td><strong>LangGraph</strong></td>
+      <td>LangChain Inc.<br><em>(Harrison Chase 등)</em></td>
+      <td>미국<br><em>(샌프란시스코)</em></td>
+      <td>Python / JS<br><em>(MIT)</em></td>
+      <td><strong>실무·엔터프라이즈 표준 1위.</strong> 상태 그래프 기반 정밀 제어 및 복구. 대규모 상용 서비스 추천</td>
+    </tr>
+    <tr>
+      <td><strong>Top 2</strong></td>
+      <td><strong>CrewAI</strong></td>
+      <td>CrewAI Inc.<br><em>(João Moura)</em></td>
+      <td>미국<br><em>(실리콘밸리 / 창시자: 브라질 출신)</em></td>
+      <td>Python<br><em>(MIT)</em></td>
+      <td><strong>대중성·입문 편의성 1위.</strong> 역할(Role) 기반 멀티 에이전트 협업. 빠른 MVP 및 교육용 추천</td>
+    </tr>
+    <tr>
+      <td><strong>Top 3</strong></td>
+      <td><strong>Pydantic AI</strong></td>
+      <td>Pydantic<br><em>(Samuel Colvin)</em></td>
+      <td>영국 / 미국<br><em>(창시자 영국 기반, 원격 중심 팀)</em></td>
+      <td>Python<br><em>(MIT)</em></td>
+      <td><strong>타입 안정성·실용성 1위.</strong> 구조화된 출력 검증 및 FastAPI 등 Python 백엔드 통합에 최적</td>
+    </tr>
+    <tr>
+      <td><strong>Top 4</strong></td>
+      <td><strong>OpenAI Agents SDK</strong></td>
+      <td>OpenAI</td>
+      <td>미국<br><em>(샌프란시스코)</em></td>
+      <td>Python / JS<br><em>(MIT)</em></td>
+      <td><strong>경량 모델 네이티브 1위.</strong> 최소 코드로 에이전트 핸드오프(Handoff) 및 가드레일 구현 시 추천</td>
+    </tr>
+    <tr>
+      <td><strong>Top 5</strong></td>
+      <td><strong>Mastra</strong> <em>(또는 Vercel AI SDK)</em></td>
+      <td>Mastra <em>(Sam Bhagwat)</em> / Vercel</td>
+      <td>미국<br><em>(샌프란시스코)</em></td>
+      <td>TypeScript<br><em>(Apache 2.0 / MIT)</em></td>
+      <td><strong>웹 풀스택 1위.</strong> Next.js, React, Node.js 등 JS/TS 환경에서 에이전트 구축 시 추천</td>
+    </tr>
+  </tbody>
+</table>
+
 ---
 
 ### 주요 배경 특징
