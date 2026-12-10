@@ -8,6 +8,8 @@
 | **Top 4** | **OpenAI Agents SDK** | OpenAI | 미국<br>*(샌프란시스코)* | Python / JS<br>*(MIT)* | **경량 모델 네이티브 1위.** 최소 코드로 에이전트 핸드오프(Handoff) 및 가드레일 구현 시 추천 |
 | **Top 5** | **Mastra** *(또는 Vercel AI SDK)* | Mastra *(Sam Bhagwat)* / Vercel | 미국<br>*(샌프란시스코)* | TypeScript<br>*(Apache 2.0 / MIT)* | **웹 풀스택 1위.** Next.js, React, Node.js 등 JS/TS 환경에서 에이전트 구축 시 추천 |
 
+---
+
 <table>
   <thead>
     <tr>
