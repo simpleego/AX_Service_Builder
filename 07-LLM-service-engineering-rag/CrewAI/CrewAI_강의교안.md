@@ -5,8 +5,7 @@
 > **기준 버전**: CrewAI 1.15.x (2026년 12월 기준 공식 문서) · 실습 노트북은 [`notebooks/`](notebooks/) 폴더
 
 ---
-<img width="1122" height="1402" alt="image" src="https://github.com/user-attachments/assets/9c32cc85-df75-41af-a1cc-e5536b1bd790" />
-
+[CrewAI](https://github.com/simpleego/AX_Service_Builder/blob/main/07-LLM-service-engineering-rag/CrewAI/CrewAI_%EA%B5%AC%EC%A1%B0.md)
 ---
 
 ## 목차
