@@ -53,7 +53,9 @@ gh pr create --fill                     # 커밋 내용으로 PR 만들기
 gh pr merge --squash --delete-branch    # 합치기
 ```
 
-<img width="90%"  alt="image" src="https://github.com/user-attachments/assets/31e758f9-8107-41e9-af3f-da160c3bbefc" />
+<img width="45%"  alt="image" src="https://github.com/user-attachments/assets/31e758f9-8107-41e9-af3f-da160c3bbefc" />  
+
+<img width="45%"  alt="image" src="https://github.com/user-attachments/assets/fdbd0c1f-584d-4b31-84f3-5d523639104f" />
 
 
 ## 알아두면 편한 것
